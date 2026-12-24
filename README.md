@@ -10,6 +10,8 @@ Kaggle I'm Something of a Painter Myself (not included).
 
 Generative model; quality is judged visually.
 
+Note: this is a baseline model. The training data has only 300 Monet paintings, so the style transfer is subtle; more data should bring the results closer to Monet's style.
+
 ## Run
 
 ```
